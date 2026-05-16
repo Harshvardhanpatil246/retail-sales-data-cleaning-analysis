@@ -1,3 +1,4 @@
+
 # Retail Sales Data Cleaning & Exploratory Data Analysis
 
 ## Project Overview
@@ -449,3 +450,7 @@ Skills:
 * Excel
 * Data Cleaning
 * Exploratory Data Analysis
+
+# retail-sales-data-cleaning-analysis
+End-to-end retail sales data cleaning and exploratory data analysis project using Python, Pandas, and business-rule validation techniques.
+
